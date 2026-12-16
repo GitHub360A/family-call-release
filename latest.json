@@ -1,0 +1,8 @@
+{
+  "versionCode": 206,
+  "versionName": "3.14.80",
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.14.80/phone-3.14.80.apk",
+  "size": 53637443,
+  "md5": "6B929F9F810F8D6DE10AD28B2EE18628",
+  "notes": "3.14.80：自助版检查升级改为公网仓库优先（手机流量也能查）；补 v3.14.79 的源码去 Key 与通话杂音三轮收敛。安装后请按 README 第八节填自己的高德 Key 重新编译。"
+}
