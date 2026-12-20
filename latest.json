@@ -1,19 +1,19 @@
 {
-  "versionCode": 269,
-  "versionName": "3.16.36",
-  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-nokey-3.16.36.apk",
+  "versionCode": 270,
+  "versionName": "3.16.37",
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.37/phone-nokey-3.16.37.apk",
   "size": 53934410,
-  "md5": "E46B6A79869A673646A160725B39D019",
-  "notes": "3.16.36：拨号页记录列表滚动时悬浮绿九点淡出（160ms）、松手淡回，不再压住滚到中间的行左端；信息页空壳会话不再占位；语音留言进入会话摘要与未读蓝点。公开分发仅提供自助 Key 版（不内置高德 Key），首次使用请在 App 内「运行自检 → 高德 Key」填入自己申请的 32 位 Key。",
-  "publishedAt": "2026-12-20 20:40:09",
+  "md5": "04F72F7F92FFFF27B92F6BD66907C453",
+  "notes": "3.16.37（vc270）：信息页空壳会话不再占位；语音留言进会话摘要与时间（[语音留言] N\"）；未听留言计入会话未读蓝点，听完即减；收到新留言即时刷新列表。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。",
+  "publishedAt": "2026-12-20 21:05:00",
   "editions": [
     {
       "id": "nokey",
       "label": "自助 Key 版（不内置高德 Key）",
-      "for": "公开分发唯一版本：App 内「运行自检 → 高德 Key」填 32 位 Key 后重启生效",
-      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-nokey-3.16.36.apk",
+      "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效",
+      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.37/phone-nokey-3.16.37.apk",
       "size": 53934410,
-      "md5": "E46B6A79869A673646A160725B39D019"
+      "md5": "04F72F7F92FFFF27B92F6BD66907C453"
     }
   ]
 }
