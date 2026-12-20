@@ -4,16 +4,16 @@
       "size": 53934410,
       "id": "nokey",
       "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效",
-      "md5": "40A23AE0F5342EBFD10F3A3163B79378",
-      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.40/phone-nokey-3.16.40.apk",
+      "md5": "E1A6A671970B81814323174B433F793D",
+      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.41/phone-nokey-3.16.41.apk",
       "label": "自助 Key 版（不内置高德 Key）"
     }
   ],
-  "publishedAt": "2026-12-21 00:20:00",
-  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.40/phone-nokey-3.16.40.apk",
-  "md5": "40A23AE0F5342EBFD10F3A3163B79378",
-  "versionCode": 273,
+  "publishedAt": "2026-12-20 23:34:00",
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.41/phone-nokey-3.16.41.apk",
+  "md5": "E1A6A671970B81814323174B433F793D",
+  "versionCode": 274,
   "size": 53934410,
-  "versionName": "3.16.40",
-  "notes": "3.16.40（vc273）：找位置的地图短号标签不再滞后（以前连查几台会挂上一个人的号）；换目标时首帧不再闪旧点，对方没回话只画「我」并说明原因；并入 3.16.39 隐藏入口「找位置」定不到位（高德 Key 未 apply + 无系统定位兜底，现双路并行 8 秒内必回）。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。"
+  "versionName": "3.16.41",
+  "notes": "3.16.41（vc274）：找位置地图上「我」和对方的圆点+短号胶囊在近距离（39 米内）改成上下分开，不再互相盖住（以前本机 6991 会被压成「91」）；78 米内仍是原来的横向错位，再远不动，坐标始终是真实回包值。家庭工具「输 4 位短号」查完位置返回后输入框不再被清空，连查第二台不用重敲。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。"
 }
