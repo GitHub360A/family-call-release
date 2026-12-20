@@ -1,8 +1,35 @@
 {
-  "versionCode": 206,
-  "versionName": "3.14.80",
-  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.14.80/phone-3.14.80.apk",
-  "size": 53637443,
-  "md5": "6B929F9F810F8D6DE10AD28B2EE18628",
-  "notes": "3.14.80：自助版检查升级改为公网仓库优先（手机流量也能查）；补 v3.14.79 的源码去 Key 与通话杂音三轮收敛。安装后请按 README 第八节填自己的高德 Key 重新编译。"
+  "versionCode": 269,
+  "versionName": "3.16.36",
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-standard-3.16.36.apk",
+  "size": 53934458,
+  "md5": "00649A67A7B5DE1C581D18BC39A2ACEE",
+  "notes": "3.16.36：拨号页记录列表滚动时悬浮绿九点淡出（160ms）、松手淡回，不再压住滚到中间的行左端；四端（Note5/荣耀/vivo/5Plus）真机验透，logcat Padding 取证，热区仍 56dp。",
+  "publishedAt": "2026-12-20 20:04:58",
+  "editions": [
+    {
+      "id": "standard",
+      "label": "通用版（内置高德 Key）",
+      "for": "荣耀 / 红米 Note 系列 / vivo / 其他品牌，装上即用",
+      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-standard-3.16.36.apk",
+      "size": 53934458,
+      "md5": "00649A67A7B5DE1C581D18BC39A2ACEE"
+    },
+    {
+      "id": "plus",
+      "label": "红米 5 Plus 系统级定制版",
+      "for": "Redmi 5 Plus（vince / MIUI 11 / Android 8.1）：tel: 入口、默认电话应用、后台来电浮层",
+      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-plus-3.16.36.apk",
+      "size": 53934462,
+      "md5": "464BCFE102B8EF6C0E5F23AE6A978B43"
+    },
+    {
+      "id": "nokey",
+      "label": "自助 Key 版（不内置高德 Key）",
+      "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效",
+      "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-nokey-3.16.36.apk",
+      "size": 53934410,
+      "md5": "E46B6A79869A673646A160725B39D019"
+    }
+  ]
 }
