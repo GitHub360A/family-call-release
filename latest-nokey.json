@@ -1,0 +1,12 @@
+{
+  "versionCode": 269,
+  "versionName": "3.16.36",
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.36/phone-nokey-3.16.36.apk",
+  "size": 53934410,
+  "md5": "E46B6A79869A673646A160725B39D019",
+  "notes": "3.16.36：拨号页记录列表滚动时悬浮绿九点淡出（160ms）、松手淡回，不再压住滚到中间的行左端；四端（Note5/荣耀/vivo/5Plus）真机验透，logcat Padding 取证，热区仍 56dp。",
+  "publishedAt": "2026-12-20 20:04:58",
+  "edition": "nokey",
+  "label": "自助 Key 版（不内置高德 Key）",
+  "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效"
+}
