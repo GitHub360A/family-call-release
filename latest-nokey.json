@@ -1,11 +1,11 @@
 {
-  "versionCode": 270,
-  "versionName": "3.16.37",
-  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.37/phone-nokey-3.16.37.apk",
+  "publishedAt": "2026-12-21 00:20:00",
+  "notes": "3.16.40（vc273）：找位置的地图短号标签不再滞后（以前连查几台会挂上一个人的号）；换目标时首帧不再闪旧点，对方没回话只画「我」并说明原因；并入 3.16.39 隐藏入口「找位置」定不到位（高德 Key 未 apply + 无系统定位兜底，现双路并行 8 秒内必回）。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。",
+  "label": "自助 Key 版（不内置高德 Key）",
+  "md5": "40A23AE0F5342EBFD10F3A3163B79378",
+  "versionName": "3.16.40",
+  "versionCode": 273,
   "size": 53934410,
-  "md5": "04F72F7F92FFFF27B92F6BD66907C453",
-  "notes": "3.16.37（vc270）：信息页空壳会话不再占位；语音留言进会话摘要与时间（[语音留言] N\"）；未听留言计入会话未读蓝点，听完即减；收到新留言即时刷新列表。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。",
-  "publishedAt": "2026-12-20 21:05:00",
   "edition": "nokey",
-  "label": "自助 Key 版（不内置高德 Key）"
+  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.40/phone-nokey-3.16.40.apk"
 }
