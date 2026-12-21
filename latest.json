@@ -1,11 +1,11 @@
 {
-  "versionCode": 281,
-  "versionName": "3.16.48",
-  "apk": "phone-nokey-3.16.48.apk",
-  "size": 54228072,
-  "md5": "DF0997B992871A77B22272B99BDFEF8D",
-  "notes": "3.16.48：共享位置每人一颗（取消数字聚合）/ 环形让位不再把人画偏两三百米 / 我置顶不再被盖 / 地图对讲与定位钮同步下移 / 荣耀地图底部黑边修复",
-  "publishedAt": "2026-12-21 15:37:33",
+  "versionCode": 283,
+  "versionName": "3.16.50",
+  "apk": "phone-nokey-3.16.50.apk",
+  "size": 54215818,
+  "md5": "5F8CACAC2447CCB0ECE3CE17F6425E18",
+  "notes": "顶栏头像组不再折叠成+N（每人单独显示）；六人同屋短号不再被压",
+  "publishedAt": "2026-12-21 17:31:12",
   "edition": "nokey",
   "label": "自助 Key 版（不内置高德 Key）",
   "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效"
