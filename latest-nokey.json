@@ -1,11 +1,12 @@
 {
-  "publishedAt": "2026-12-20 23:34:00",
-  "notes": "3.16.41（vc274）：找位置地图上「我」和对方的圆点+短号胶囊在近距离（39 米内）改成上下分开，不再互相盖住（以前本机 6991 会被压成「91」）；78 米内仍是原来的横向错位，再远不动，坐标始终是真实回包值。家庭工具「输 4 位短号」查完位置返回后输入框不再被清空，连查第二台不用重敲。公开分发仅提供自助 Key 版：首次使用请在 App 内「运行自检 → 高德 Key」填入 32 位 Key。",
-  "label": "自助 Key 版（不内置高德 Key）",
-  "md5": "E1A6A671970B81814323174B433F793D",
-  "versionName": "3.16.41",
-  "versionCode": 274,
-  "size": 53934410,
+  "versionCode": 281,
+  "versionName": "3.16.48",
+  "apk": "phone-nokey-3.16.48.apk",
+  "size": 54228072,
+  "md5": "DF0997B992871A77B22272B99BDFEF8D",
+  "notes": "3.16.48：共享位置每人一颗（取消数字聚合）/ 环形让位不再把人画偏两三百米 / 我置顶不再被盖 / 地图对讲与定位钮同步下移 / 荣耀地图底部黑边修复",
+  "publishedAt": "2026-12-21 15:37:33",
   "edition": "nokey",
-  "apk": "https://github.com/GitHub360A/family-call-release/releases/download/v3.16.41/phone-nokey-3.16.41.apk"
+  "label": "自助 Key 版（不内置高德 Key）",
+  "for": "想用自己的高德 Key：App 内「运行自检 → 高德 Key」填 32 位 Key，重启即生效"
 }
